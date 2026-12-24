@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="528" viewBox="0 0 1000 528" role="img" aria-labelledby="title desc">
+<title id="title">Lyu @nagi-hikaru</title>
+<desc id="desc">HIT Shenzhen. 7 public repositories, 7 stars. 420 commits, 9 repositories contributed to, 0 followers. 48247 lines added, 20712 deleted.</desc>
+<defs>
+<linearGradient id="wings" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="58" y2="467">
+<stop stop-color="#ffe5ef"/><stop offset=".46" stop-color="#e67baf"/>
+<stop offset=".78" stop-color="#ffe5ef"/><stop offset="1" stop-color="#e67baf"/>
+</linearGradient></defs>
+<rect width="100%" height="100%" rx="12" fill="#151922"/>
+<g font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="18">
+<g fill="url(#wings)" font-size="14" font-weight="bold" xml:space="preserve" style="white-space:pre;font-variant-ligatures:none">
+<text x="10" y="52.0">                                   .</text>
+<text x="10" y="67.0">        +</text>
+<text x="10" y="82.0">                      .</text>
+<text x="10" y="97.0">   __                        *            __</text>
+<text x="10" y="112.0">  (  `-._      o               o      _.-'  )</text>
+<text x="10" y="127.0">   ) %*:. `-.   \             /   .-' .:*% (</text>
+<text x="10" y="142.0">  ( . #@%*:  `.  \           /  .'  :*%@# . )</text>
+<text x="10" y="157.0">   \ @ .#@@#:. `. \         / .' .:#@@#. @ /</text>
+<text x="10" y="172.0">   ( #@+: *@@%=  \ \       / /  =%@@* :+@# )</text>
+<text x="10" y="187.0">    \ .@@%-.*@@#- \ \     / / -#@@*.-%@@. /</text>
+<text x="10" y="202.0">     ) %.%@#=:#@@+ \ \   / / +@@#:=#@%.% (</text>
+<text x="10" y="217.0">     \ *@+.%@#-=#@= \ \o/ / =@#=-#@%.+@* /</text>
+<text x="10" y="232.0">      \ .@@%%%@%:+@* \ @ / *@+:%@%%%@@. /</text>
+<text x="10" y="247.0">  .    ) @%%*+++**=*+ \#/ +*=**+++*%%@ (</text>
+<text x="10" y="262.0"> +     \ *-..::-=++=--.%.--=++=-::..-* /</text>
+<text x="10" y="277.0">        `-===---::::...@...::::---===-'     *</text>
+<text x="10" y="292.0">       .-+*#%%###**+==-@-==+**###%%#*+-.</text>
+<text x="10" y="307.0">      / *%+::-=++**#%#:%:#%#**++=-::+%* \    .</text>
+<text x="10" y="322.0">     / %*.:*@@%#+=:+%= # =%+:=+#%@@*:.*% \</text>
+<text x="10" y="337.0">    ( @+ %@@*..*@+:*+  *  +*:+@*..*@@% +@ )</text>
+<text x="10" y="352.0">     ) # @+.:=+ -@ @   +   @ @- +=:.+@ # (</text>
+<text x="10" y="367.0">    ( *% #:+@@%: * %   :   % * :%@@+:# %* )</text>
+<text x="10" y="382.0">     \ @. %-+*-.% #    '    # %.-*+-% .@ /</text>
+<text x="10" y="397.0">      ) +@ *###* +           + *###* @+ (</text>
+<text x="10" y="412.0">     ( #. %@#*::/             \::*#@% .# )</text>
+<text x="10" y="427.0">    . \ @+. -+=/               \=+- .+@ /</text>
+<text x="10" y="442.0">       ) %@@+-'      +          `-+@@% (</text>
+<text x="10" y="457.0">      / ,.-'                    *  `-., \</text>
+<text x="10" y="472.0">     / /                               \ \</text>
+<text x="10" y="487.0">    (_/         .                       \_)</text>
+</g>
+<text x="430" y="43" fill="#fff1f7" font-size="19" font-weight="bold">lyu@nagi-hikaru</text>
+<path d="M622.0 37 H958" stroke="#485364" stroke-width="1.3"/>
+<circle cx="966" cy="37" r="2" fill="#e67baf"/>
+<path d="M517 69 H826" fill="none" stroke="#485364" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
+<text x="430" y="72" fill="#efbc87">School:</text>
+<text x="968" y="72" fill="#cde2f4" text-anchor="end">HIT Shenzhen</text>
+<path d="M539 95 H793" fill="none" stroke="#485364" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
+<text x="430" y="98" fill="#efbc87">Location:</text>
+<text x="968" y="98" fill="#cde2f4" text-anchor="end">Shenzhen, China</text>
+<path d="M506 121 H716" fill="none" stroke="#485364" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
+<text x="430" y="124" fill="#efbc87">Focus:</text>
+<text x="968" y="124" fill="#cde2f4" text-anchor="end">AI, Backend, CLI tools</text>
+<path d="M550 147 H749" fill="none" stroke="#485364" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
+<text x="430" y="150" fill="#efbc87">Languages:</text>
+<text x="968" y="150" fill="#cde2f4" text-anchor="end">Go, Python, Java, C</text>
+<path d="M506 173 H694" fill="none" stroke="#485364" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
+<text x="430" y="176" fill="#efbc87">Stack:</text>
+<text x="968" y="176" fill="#cde2f4" text-anchor="end">Gin, GORM, FastAPI, Eino</text>
+<text x="430" y="220" fill="#fff1f7" font-size="19" font-weight="bold">Projects</text>
+<path d="M540.8 214 H958" stroke="#485364" stroke-width="1.3"/>
+<circle cx="966" cy="214" r="2" fill="#e67baf"/>
+<path d="M517 246 H694" fill="none" stroke="#485364" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
+<text x="430" y="249" fill="#efbc87">gofuck:</text>
+<text x="968" y="249" fill="#cde2f4" text-anchor="end">Shell command correction</text>
+<path d="M539 272 H749" fill="none" stroke="#485364" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
+<text x="430" y="275" fill="#efbc87">todo-api:</text>
+<text x="968" y="275" fill="#cde2f4" text-anchor="end">Task management API</text>
+<text x="430" y="319" fill="#fff1f7" font-size="19" font-weight="bold">Contact</text>
+<path d="M529.2 313 H958" stroke="#485364" stroke-width="1.3"/>
+<circle cx="966" cy="313" r="2" fill="#e67baf"/>
+<path d="M495 345 H727" fill="none" stroke="#485364" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
+<text x="430" y="348" fill="#efbc87">Blog:</text>
+<text x="968" y="348" fill="#cde2f4" text-anchor="end">nagi-hikaru.github.io</text>
+<path d="M506 371 H782" fill="none" stroke="#485364" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
+<text x="430" y="374" fill="#efbc87">Email:</text>
+<text x="968" y="374" fill="#cde2f4" text-anchor="end">420919898@qq.com</text>
+<text x="430" y="418" fill="#fff1f7" font-size="19" font-weight="bold">GitHub Stats</text>
+<path d="M587.2 412 H958" stroke="#485364" stroke-width="1.3"/>
+<circle cx="966" cy="412" r="2" fill="#e67baf"/>
+<path d="M747 433 v17" stroke="#cde2f4" stroke-width="1.35"/>
+<path d="M747 459 v17" stroke="#cde2f4" stroke-width="1.35"/>
+<path d="M504.9 444 H527.4" stroke="#485364" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
+<g font-size="18.00"><text x="430" y="447" fill="#efbc87">Repos:</text><text x="734" y="447" text-anchor="end" xml:space="preserve"><tspan fill="#cde2f4">7 (</tspan><tspan fill="#efbc87">Contributed:</tspan><tspan fill="#cde2f4"> 9)</tspan></text></g>
+<path d="M834.9 444 H948.0" stroke="#485364" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
+<g font-size="18.00"><text x="760" y="447" fill="#efbc87">Stars:</text><text x="968" y="447" text-anchor="end" xml:space="preserve"><tspan fill="#cde2f4">7</tspan></text></g>
+<path d="M526.8 470 H692.1" stroke="#485364" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
+<g font-size="18.00"><text x="430" y="473" fill="#efbc87">Commits:</text><text x="734" y="473" text-anchor="end" xml:space="preserve"><tspan fill="#cde2f4">420</tspan></text></g>
+<path d="M878.8 470 H948.0" stroke="#485364" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
+<g font-size="18.00"><text x="760" y="473" fill="#efbc87">Followers:</text><text x="968" y="473" text-anchor="end" xml:space="preserve"><tspan fill="#cde2f4">0</tspan></text></g>
+<g font-size="16.82"><text x="430" y="499" fill="#efbc87">Lines of Code on GitHub:</text><text x="968" y="499" text-anchor="end" xml:space="preserve"><tspan fill="#cde2f4">27,535 (</tspan><tspan fill="#7bdc99">48,247++</tspan><tspan fill="#cde2f4">, </tspan><tspan fill="#ff928c">20,712--</tspan><tspan fill="#cde2f4">)</tspan></text></g>
+</g></svg>
