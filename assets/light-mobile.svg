@@ -6,7 +6,6 @@
 <stop stop-color="#b82865"/><stop offset=".46" stop-color="#70265a"/>
 <stop offset=".78" stop-color="#b82865"/><stop offset="1" stop-color="#70265a"/>
 </linearGradient></defs>
-<rect width="100%" height="100%" rx="12" fill="#f6f8fa"/>
 <g font-family="'SFMono-Regular',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="18">
 <text x="30" y="43" fill="#25212f" font-size="19" font-weight="bold">lyu@nagi-hikaru</text>
 <path d="M222.0 37 H558" stroke="#aab4c1" stroke-width="1.3"/>

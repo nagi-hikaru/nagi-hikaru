@@ -33,10 +33,11 @@ CONTACT = [
     ('Email', '420919898@qq.com'),
 ]
 
-# Colors: background, section heading, key, value, divider, wing highlights, wing shadows
+# Leave the SVG canvas transparent so GitHub supplies the page background.
+# Colors: section heading, key, value, divider, wing highlights, wing shadows
 THEMES = {
-    "dark": ('#151922', '#fff1f7', '#efbc87', '#cde2f4', '#485364', '#ffe5ef', '#e67baf'),
-    "light": ('#f6f8fa', '#25212f', '#894416', '#183f61', '#aab4c1', '#b82865', '#70265a'),
+    "dark": ('#fff1f7', '#efbc87', '#cde2f4', '#485364', '#ffe5ef', '#e67baf'),
+    "light": ('#25212f', '#894416', '#183f61', '#aab4c1', '#b82865', '#70265a'),
 }
 
 
@@ -178,7 +179,7 @@ def card(stats, theme, compact=False):
     """Build one SVG from the statistics shared by all four profile variants."""
     count, stars = stats['repos'], stats['stars']
     added, deleted = stats['additions'], stats['deletions']
-    bg, title, key, value, rule, rose, mauve = THEMES[theme]
+    title, key, value, rule, rose, mauve = THEMES[theme]
 
     # Each project or contact adds a 26 px row. Compact cards omit the butterfly.
     contact_y = 267 + 26 * len(PROJECTS)
@@ -202,7 +203,6 @@ def card(stats, theme, compact=False):
         f'<stop stop-color="{rose}"/><stop offset=".46" stop-color="{mauve}"/>',
         f'<stop offset=".78" stop-color="{rose}"/><stop offset="1" stop-color="{mauve}"/>',
         '</linearGradient></defs>',
-        f'<rect width="100%" height="100%" rx="12" fill="{bg}"/>',
         (
             """<g font-family="'SFMono-Regular',Menlo,Consolas,"""
             """'Liberation Mono','DejaVu Sans Mono',monospace" font-size="18">"""
