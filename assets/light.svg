@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="528" viewBox="0 0 1000 528" role="img" aria-labelledby="title desc">
 <title id="title">Lyu @nagi-hikaru</title>
-<desc id="desc">HIT Shenzhen. 7 public repositories, 7 stars. 424 commits, 9 repositories contributed to, 0 followers. 49028 lines added, 20789 deleted.</desc>
+<desc id="desc">HIT Shenzhen. 7 public repositories, 7 stars. 425 commits, 9 repositories contributed to, 0 followers. 49033 lines added, 20798 deleted.</desc>
 <defs>
 <linearGradient id="wings" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="58" y2="467">
 <stop stop-color="#b82865"/><stop offset=".46" stop-color="#70265a"/>
@@ -85,8 +85,8 @@
 <path d="M834.9 444 H948.0" stroke="#aab4c1" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
 <g font-size="18.00"><text x="760" y="447" fill="#894416">Stars:</text><text x="968" y="447" text-anchor="end" xml:space="preserve"><tspan fill="#183f61">7</tspan></text></g>
 <path d="M526.8 470 H692.1" stroke="#aab4c1" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
-<g font-size="18.00"><text x="430" y="473" fill="#894416">Commits:</text><text x="734" y="473" text-anchor="end" xml:space="preserve"><tspan fill="#183f61">424</tspan></text></g>
+<g font-size="18.00"><text x="430" y="473" fill="#894416">Commits:</text><text x="734" y="473" text-anchor="end" xml:space="preserve"><tspan fill="#183f61">425</tspan></text></g>
 <path d="M878.8 470 H948.0" stroke="#aab4c1" stroke-dasharray="0.1 8" stroke-width="2" stroke-linecap="round"/>
 <g font-size="18.00"><text x="760" y="473" fill="#894416">Followers:</text><text x="968" y="473" text-anchor="end" xml:space="preserve"><tspan fill="#183f61">0</tspan></text></g>
-<g font-size="16.82"><text x="430" y="499" fill="#894416">Lines of Code on GitHub:</text><text x="968" y="499" text-anchor="end" xml:space="preserve"><tspan fill="#183f61">28,239 (</tspan><tspan fill="#116d35">49,028++</tspan><tspan fill="#183f61">, </tspan><tspan fill="#b62932">20,789--</tspan><tspan fill="#183f61">)</tspan></text></g>
+<g font-size="16.82"><text x="430" y="499" fill="#894416">Lines of Code on GitHub:</text><text x="968" y="499" text-anchor="end" xml:space="preserve"><tspan fill="#183f61">28,235 (</tspan><tspan fill="#116d35">49,033++</tspan><tspan fill="#183f61">, </tspan><tspan fill="#b62932">20,798--</tspan><tspan fill="#183f61">)</tspan></text></g>
 </g></svg>
