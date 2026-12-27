@@ -175,6 +175,164 @@ def collect():
     )
 
 
+# The stars are part of the original text, separate from the moving wings.
+SPARKLES = {
+    (0, 35), (1, 8), (2, 22), (3, 29), (13, 2), (14, 1), (15, 44),
+    (17, 45), (25, 4), (26, 21), (27, 32), (29, 16),
+}
+
+# Each pose gives the time in seconds and the fraction of a full wing fold.
+# Leave room after long strokes for the wings to settle at full span.
+DURATION = 18
+POSES = [
+    (0, .035), (.94, .94), (2.18, 0), (2.88, .31), (3.85, .02),
+    (5.14, .105), (5.9, .055), (7.34, .73), (9.02, 0),
+    (10.18, .16), (10.86, .08), (11.68, 1), (12.8, .04),
+    (13.41, .53), (14.42, 0), (15.88, .09), (16.8, .18), (18, .035),
+]
+
+
+def motion(height):
+    """Sweep each pair of wings around a shared hinge on the thorax."""
+    hinge = (height - 424) / 2 + 227
+    css = [
+        '<style>',
+        '@media (prefers-reduced-motion: no-preference) {',
+        f'  .butterfly {{ --axis: calc(10px + 23.5ch); --hinge: {hinge:g}px; }}',
+        f'  .butterfly {{ --period: {DURATION}s; }}',
+        """  .butterfly, .bank, .sweep, .wing, .fan {
+    transform-origin: var(--axis) var(--hinge);
+  }
+  .west { --sign: 1; }
+  .east { --sign: -1; }
+  .butterfly { animation: glide 13.6s ease-in-out infinite; }
+  .bank { animation: turn 13.6s ease-in-out infinite; }
+  .rise { animation: buoyancy var(--period) ease-in-out infinite; }
+  .wing { animation: fold var(--period) cubic-bezier(.43,0,.34,1) infinite; }
+  .sweep { animation: arc var(--period) ease-in-out infinite; }
+  .fore { animation: reach var(--period) ease-in-out infinite; }
+  .hind { animation: trail var(--period) ease-in-out infinite; }
+  .feelers, .antenna { transform-origin: var(--axis) calc(var(--hinge) - 62px); }
+  .feelers { animation: gather var(--period) ease-in-out infinite; }
+  .antenna { animation: feel 9.7s ease-in-out infinite; }
+  .antenna.east { animation-duration: 11.8s; animation-delay: -4s; }
+  .dust .upper { transform: translateY(-24px); }
+  .dust .lower { transform: translate(-18px,17px); }
+  .dust .outer { transform: translateX(-10px); }
+  .dust { animation: glint 7.4s ease-in-out infinite; }
+  .dust.b { animation-delay: -3s; animation-duration: 9.3s; }
+  .dust.c { animation-delay: -5s; animation-duration: 11s; }
+}
+@keyframes glint {
+  0%, 100% { opacity: .58; }
+  40% { opacity: 1; }
+  76% { opacity: .72; }
+}
+@keyframes glide {
+  0%, 100% { transform: translateX(-6px); }
+  26% { transform: translateX(6px); }
+  50% { transform: translateX(-3px); }
+  69% { transform: translateX(3px); }
+}
+@keyframes turn {
+  0%, 100% { transform: rotate(.4deg); }
+  12% { transform: rotate(1.8deg); }
+  38% { transform: rotate(-1.9deg); }
+  62% { transform: rotate(.95deg); }
+  87% { transform: rotate(-1.3deg); }
+}
+@keyframes feel {
+  0%, 100% { transform: rotate(0deg); }
+  26% { transform: rotate(calc(1.6deg * var(--sign))); }
+  56% { transform: rotate(calc(-.6deg * var(--sign))); }
+  82% { transform: rotate(calc(.9deg * var(--sign))); }
+}""",
+    ]
+
+    def track(name, poses, transform):
+        css.append('@keyframes ' + name + ' {')
+        for t, amount in poses:
+            css.append(f'  {100*t/DURATION:.3f}% {{ transform: {transform(amount)}; }}')
+        css.append('}')
+
+    # The leading edges rise before the wings close. The lower lobes lag behind
+    # so a tip follows a curved path rather than retracing a single line.
+    def delay(phase, factor):
+        return [(t + phase * depth, depth * factor) for t, depth in POSES[1:-1]]
+
+    def tilt(axis, degrees):
+        return f'skew{axis}(calc({degrees:.3f}deg * var(--sign)))'
+
+    track('fold', POSES, lambda v: f'scaleX({1 - .274 * v:.4f})')
+    track('arc', [(0, 0)] + delay(-.245, 6.1) + [(DURATION, 0)], lambda d: tilt('Y', d))
+    track('reach', [(0, 0)] + delay(.105, 3.15) + [(DURATION, 0)], lambda d: tilt('X', d))
+    track('trail', [(0, 0)] + delay(.385, 4.85) + [(DURATION, 0)], lambda d: tilt('X', d))
+    track('gather', POSES, lambda v: f'scaleX({1 - .157 * v:.4f})')
+    track('buoyancy', [
+        (0, 2.6), (.77, 3.4), (2.54, -8.3), (3.14, -7.3), (4.19, -9.6),
+        (7.02, 2.5), (9.54, -7.7), (11.51, 4), (13.08, -6.5),
+        (13.58, -5.2), (14.94, -10.4), (18, 2.6),
+    ], lambda dy: f'translateY({dy:g}px)')
+    css.append('</style>')
+    return '\n'.join(css)
+
+
+def butterfly(height):
+    """Separate the artwork into articulated layers on the original monospace grid."""
+    art = (ROOT / 'scripts/butterfly.txt').read_text(encoding='utf-8').splitlines()
+
+    def layer(row, col):
+        if (row, col) in SPARKLES:
+            return 'abc'[(row + col) % 3]
+        if col == 23:
+            return 'body'
+        if 4 <= row <= 11 and abs(col - 23) == 12 - row:
+            return 'west antenna' if col < 23 else 'east antenna'
+        side = 'west' if col < 23 else 'east'
+        return side + (' fore' if row < 16 else ' hind')
+
+    svg = [
+        motion(height),
+        '<g fill="url(#wings)" font-size="14" font-weight="bold" xml:space="preserve" '
+        'style="white-space:pre;font-variant-ligatures:none">',
+    ]
+
+    def draw(name, rows):
+        for i in rows:
+            line = ''.join(c if layer(i, j) == name else ' ' for j, c in enumerate(art[i])).rstrip()
+            if line:
+                text = escape(line.replace(' ', chr(160)), quote=False)
+                # Give the antennae and tail enough clearance during turns.
+                offset = {3: 'upper', 25: 'outer', 27: 'lower'}.get(i) if name in 'abc' else None
+                attr = f' class="{offset}"' if offset else ''
+                y = (height - 424) / 2 + 15 * i
+                svg.append(f'<text{attr} x="10" y="{y:.1f}">{text}</text>')
+
+    for group in 'abc':
+        svg.append(f'<g class="dust {group}">')
+        draw(group, range(len(art)))
+        svg.append('</g>')
+
+    svg.append('<g class="butterfly"><g class="bank"><g class="rise">')
+    for side in ('west', 'east'):
+        svg.append(f'<g class="{side}"><g class="sweep"><g class="wing">')
+        for wing in ('fore', 'hind'):
+            svg.append(f'<g class="fan {wing}">')
+            draw(f'{side} {wing}', range(len(art)))
+            svg.append('</g>')
+        svg.append('</g></g></g>')
+
+    svg.append('<g class="feelers">')
+    for side in ('west', 'east'):
+        svg.append(f'<g class="antenna {side}">')
+        draw(side + ' antenna', range(len(art)))
+        svg.append('</g>')
+    svg.append('</g>')
+    draw('body', range(len(art)))
+    svg.append('</g></g></g></g>')
+    return '\n'.join(svg)
+
+
 def card(stats, theme, compact=False):
     """Build one SVG from the statistics shared by all four profile variants."""
     count, stars = stats['repos'], stats['stars']
@@ -211,19 +369,7 @@ def card(stats, theme, compact=False):
     add = svg.append
 
     if not compact:
-        art = (ROOT / 'scripts/butterfly.txt').read_text(encoding='utf-8').splitlines()
-        add(
-            '<g fill="url(#wings)" font-size="14" font-weight="bold" xml:space="preserve" '
-            'style="white-space:pre;font-variant-ligatures:none">'
-        )
-        for i, line in enumerate(art):
-            # Nonbreaking spaces keep browsers from collapsing the ASCII art.
-            line = line.replace(" ", chr(160))
-            add(
-                f'<text x="10" y="{(height - 424) / 2 + 15 * i:.1f}">'
-                f'{escape(line, quote=False)}</text>'
-            )
-        add('</g>')
+        add(butterfly(height))
 
     def section(y, name):
         start = left + len(name) * 11.6 + 18
